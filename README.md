@@ -8,7 +8,7 @@ I'm a UX/Product Designer based in Grenoble, France, specializing in:
 - **Data-heavy, domain-expert tools** for public institutions and field operators
 
 Currently at **Camptocamp**, working on geospatial SDI products for French public institutions (IGN, regional territories).
-Freelance at **Kairn Design Studio** — UX for industrial hardware interfaces (climbing equipment, e-bike UI, avalanche transceivers).
+with experience at **Kairn Design Studio** — UX for industrial hardware interfaces (climbing equipment, e-bike UI, avalanche transceivers), Saprea, Uthan Nonprofit that fight child sexual abuse, and other tech companies.
 
 ## Stack & tools
 Figma · Storybook · GitHub · AI-assisted workflows (Claude, v0) · RGAA/WCAG
